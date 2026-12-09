@@ -34,7 +34,7 @@
 從可信來源取得專案，核對來源與檔案後，以 ROOT 執行：
 
 ```bash
-git clone https://github.com/bili999005/BT-VPS-WAF.git
+git clone https://github.com/bili999005/-VPS-.git BT-VPS-WAF
 cd BT-VPS-WAF
 bash install.sh
 ```
