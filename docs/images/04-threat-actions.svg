@@ -31,5 +31,5 @@
 <rect x="176" y="519" width="145" height="42" rx="7" fill="#a3293a" stroke="none"/>
 <text x="248.5" y="546" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">永久刪除</text>
 <text x="44" y="615" fill="#a3293a" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="start">注意：一鍵清理只處理符合條件的感染暫存檔；正式網站不盲目刪除。</text>
-<text x="28" y="640" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT-VPS-Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+<text x="28" y="640" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
 </svg>

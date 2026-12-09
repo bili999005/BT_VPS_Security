@@ -1,4 +1,4 @@
-# BT-VPS-Security｜寶塔 VPS 智慧安全防護
+# BT_VPS_Security｜寶塔 VPS 智慧安全防護
 
 **版本：1.3.0**　｜　**語言：台灣繁體中文**
 
@@ -40,8 +40,8 @@
 從可信來源取得專案，核對來源與檔案後，以 ROOT 執行：
 
 ```bash
-git clone https://github.com/bili999005/-VPS-.git BT-VPS-Security
-cd BT-VPS-Security
+git clone https://github.com/bili999005/BT_VPS_Security.git
+cd BT_VPS_Security
 sha256sum -c SHA256SUMS
 bash install.sh
 ```
