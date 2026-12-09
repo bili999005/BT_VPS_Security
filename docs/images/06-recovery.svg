@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img" aria-label="重裝與救援流程">
+<title>重裝與救援流程</title>
+<defs><linearGradient id="hero"><stop stop-color="#102b42"/><stop offset="1" stop-color="#17645f"/></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="600" rx="0" fill="#edf3f8" stroke="none"/>
+<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none"/>
+<text x="48" y="64" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="31" font-weight="700" text-anchor="start">重裝與救援流程</text>
+<text x="48" y="95" fill="#e1f2f2" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">程式備份不包含資料庫、登入憑證、威脅歷史或隔離檔</text>
+<rect x="50" y="140" width="940" height="76" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="72" y="170" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">保存可信程式備份</text>
+<text x="72" y="198" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">GitHub 原始碼 + 本機救援包；保留 SHA256</text>
+<path d="M520 218v23m-7-7 7 7 7-7" stroke="#326b9a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="50" y="245" width="940" height="76" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="72" y="275" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">重建 Linux 與寶塔</text>
+<text x="72" y="303" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">先更新系統安全修補，獨立復原網站與資料庫</text>
+<path d="M520 323v23m-7-7 7 7 7-7" stroke="#326b9a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="50" y="350" width="940" height="76" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="72" y="380" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">重新安裝外掛</text>
+<text x="72" y="408" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">bash install.sh；重新取得 Maldet 病毒庫</text>
+<path d="M520 428v23m-7-7 7 7 7-7" stroke="#326b9a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="50" y="455" width="940" height="76" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="72" y="485" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">核對網路防護</text>
+<text x="72" y="513" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">確認新網卡、IPv4、管理埠及 Cloudflare 規則後另行啟用</text>
+<text x="28" y="580" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT-VPS-Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+</svg>

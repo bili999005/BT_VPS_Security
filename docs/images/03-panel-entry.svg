@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="570" viewBox="0 0 1040 570" role="img" aria-label="寶塔面板入口">
+<title>寶塔面板入口</title>
+<defs><linearGradient id="hero"><stop stop-color="#102b42"/><stop offset="1" stop-color="#17645f"/></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="570" rx="0" fill="#edf3f8" stroke="none"/>
+<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none"/>
+<text x="48" y="64" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="31" font-weight="700" text-anchor="start">寶塔面板入口</text>
+<text x="48" y="95" fill="#e1f2f2" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">首頁快捷區 → VPS 智慧安全防護（版面依寶塔版本而異）</text>
+<rect x="24" y="140" width="220" height="392" rx="12" fill="#152d40" stroke="none"/>
+<text x="46" y="177" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">寶塔 Linux 面板</text>
+<rect x="36" y="193" width="196" height="40" rx="8" fill="#145e55" stroke="none"/>
+<text x="52" y="220" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="700" text-anchor="start">首頁</text>
+<text x="52" y="266" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">網站</text>
+<text x="52" y="312" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">資料庫</text>
+<text x="52" y="358" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">Docker</text>
+<text x="52" y="404" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">監控</text>
+<text x="52" y="450" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">安全中心</text>
+<text x="52" y="496" fill="#d7e4ec" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="19" font-weight="400" text-anchor="start">軟體商店</text>
+<rect x="260" y="140" width="756" height="392" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="282" y="178" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">首頁 / 軟體</text>
+<rect x="282" y="205" width="344" height="140" rx="12" fill="#e2f2ec" stroke="#18796b"/>
+<text x="302" y="241" fill="#145e55" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="24" font-weight="700" text-anchor="start">VPS 智慧安全防護</text>
+<text x="302" y="271" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="18" font-weight="400" text-anchor="start">V1.3.0</text>
+<rect x="302" y="285" width="150" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="377.0" y="312" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">點選外掛</text>
+<rect x="644" y="205" width="344" height="140" rx="12" fill="#f1f5f8" stroke="#c3d0da"/>
+<text x="664" y="260" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">Nginx</text>
+<rect x="282" y="360" width="344" height="140" rx="12" fill="#f1f5f8" stroke="#c3d0da"/>
+<text x="302" y="415" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">MySQL</text>
+<rect x="644" y="360" width="344" height="140" rx="12" fill="#f1f5f8" stroke="#c3d0da"/>
+<text x="664" y="415" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">Docker</text>
+<text x="282" y="520" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">若首頁已滿，依面板版本尋找第三方外掛入口。</text>
+<text x="28" y="550" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT-VPS-Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+</svg>

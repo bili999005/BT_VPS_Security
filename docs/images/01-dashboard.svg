@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="650" viewBox="0 0 1040 650" role="img" aria-label="安全總覽與掃描控制">
+<title>安全總覽與掃描控制</title>
+<defs><linearGradient id="hero"><stop stop-color="#102b42"/><stop offset="1" stop-color="#17645f"/></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="650" rx="0" fill="#edf3f8" stroke="none"/>
+<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none"/>
+<text x="48" y="64" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="31" font-weight="700" text-anchor="start">安全總覽與掃描控制</text>
+<text x="48" y="95" fill="#e1f2f2" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">介面區塊導覽：病毒庫、掃描按鈕、進度與主機資源</text>
+<rect x="24" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="40" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">掃描狀態</text>
+<text x="40" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">已完成</text>
+<rect x="274" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="290" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">本次特徵命中</text>
+<text x="290" y="203" fill="#8a4b12" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">2</text>
+<rect x="524" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="540" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">Maldet 病毒庫</text>
+<text x="540" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">已就緒</text>
+<rect x="774" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="790" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">SSH 防護</text>
+<text x="790" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">運作中</text>
+<rect x="24" y="248" width="992" height="157" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="44" y="282" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">掃描控制中心</text>
+<rect x="44" y="297" width="122" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="105.0" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">快速掃描</text>
+<rect x="174" y="297" width="122" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="235.0" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">網站掃描</text>
+<rect x="304" y="297" width="145" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="376.5" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">廣範圍掃描</text>
+<rect x="457" y="297" width="122" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="518.0" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">木馬後門</text>
+<rect x="587" y="297" width="145" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="659.5" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Docker 程序</text>
+<rect x="740" y="297" width="122" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="801.0" y="324" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">病毒掃描</text>
+<text x="44" y="370" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">網站特徵掃描：1,000 / 1,000 個範例檔案</text>
+<rect x="44" y="380" width="950" height="12" rx="6" fill="#dce6ec" stroke="none"/>
+<rect x="44" y="380" width="950.0" height="12" rx="6" fill="#18796b" stroke="none"/>
+<rect x="24" y="421" width="482" height="185" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="44" y="455" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="22" font-weight="700" text-anchor="start">主機資源</text>
+<text x="44" y="491" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">主機負載</text>
+<rect x="160" y="480" width="275" height="12" rx="6" fill="#dce6ec" stroke="none"/>
+<rect x="160" y="480" width="99.0" height="12" rx="6" fill="#18796b" stroke="none"/>
+<text x="486" y="491" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="700" text-anchor="end">36%</text>
+<text x="44" y="527" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">RAM</text>
+<rect x="160" y="516" width="275" height="12" rx="6" fill="#dce6ec" stroke="none"/>
+<rect x="160" y="516" width="132.0" height="12" rx="6" fill="#18796b" stroke="none"/>
+<text x="486" y="527" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="700" text-anchor="end">48%</text>
+<text x="44" y="563" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">磁碟</text>
+<rect x="160" y="552" width="275" height="12" rx="6" fill="#dce6ec" stroke="none"/>
+<rect x="160" y="552" width="74.25" height="12" rx="6" fill="#18796b" stroke="none"/>
+<text x="486" y="563" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="700" text-anchor="end">27%</text>
+<rect x="522" y="421" width="494" height="185" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="542" y="455" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="22" font-weight="700" text-anchor="start">最近掃描命中趨勢</text>
+<rect x="550" y="545" width="30" height="35" rx="4" fill="#18796b" stroke="none"/>
+<rect x="593" y="475" width="30" height="105" rx="4" fill="#18796b" stroke="none"/>
+<rect x="636" y="545" width="30" height="35" rx="4" fill="#18796b" stroke="none"/>
+<rect x="679" y="510" width="30" height="70" rx="4" fill="#18796b" stroke="none"/>
+<rect x="722" y="577" width="30" height="3" rx="4" fill="#18796b" stroke="none"/>
+<rect x="765" y="510" width="30" height="70" rx="4" fill="#18796b" stroke="none"/>
+<rect x="808" y="545" width="30" height="35" rx="4" fill="#18796b" stroke="none"/>
+<rect x="851" y="577" width="30" height="3" rx="4" fill="#18796b" stroke="none"/>
+<rect x="894" y="510" width="30" height="70" rx="4" fill="#18796b" stroke="none"/>
+<rect x="937" y="545" width="30" height="35" rx="4" fill="#18796b" stroke="none"/>
+<text x="542" y="598" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="14" font-weight="400" text-anchor="start">命中包含可疑特徵，並非確診數量</text>
+<text x="28" y="630" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT-VPS-Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+</svg>

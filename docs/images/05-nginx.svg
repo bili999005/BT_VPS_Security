@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="655" viewBox="0 0 1040 655" role="img" aria-label="Nginx 與網路防護">
+<title>Nginx 與網路防護</title>
+<defs><linearGradient id="hero"><stop stop-color="#102b42"/><stop offset="1" stop-color="#17645f"/></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="655" rx="0" fill="#edf3f8" stroke="none"/>
+<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none"/>
+<text x="48" y="64" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="31" font-weight="700" text-anchor="start">Nginx 與網路防護</text>
+<text x="48" y="95" fill="#e1f2f2" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">巡檢、規則掛載與累積封包統計</text>
+<rect x="24" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="40" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">核心早期攔截</text>
+<text x="40" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">12,450</text>
+<rect x="274" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="290" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">網站連線攔截</text>
+<text x="290" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">820</text>
+<rect x="524" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="540" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">管理埠攔截</text>
+<text x="540" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">16</text>
+<rect x="774" y="138" width="242" height="92" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="790" y="166" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">設定完整性</text>
+<text x="790" y="203" fill="#18796b" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="26" font-weight="700" text-anchor="start">0 / 12</text>
+<rect x="24" y="248" width="992" height="274" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="44" y="284" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="24" font-weight="700" text-anchor="start">Nginx 與網路防護中心</text>
+<rect x="44" y="300" width="180" height="42" rx="7" fill="#145e55" stroke="none"/>
+<text x="134.0" y="327" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">立即安全檢查</text>
+<text x="250" y="326" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">每 5 分鐘自動巡檢及缺失規則恢復</text>
+<rect x="940" y="305" width="50" height="25" rx="12" fill="#18796b" stroke="none"/>
+<rect x="966" y="307" width="21" height="21" rx="10" fill="#fff" stroke="none"/>
+<text x="44" y="375" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="20" font-weight="700" text-anchor="start">最近攔截封包趨勢</text>
+<rect x="46" y="464" width="61" height="24" rx="4" fill="#18796b" stroke="none"/>
+<rect x="125" y="452" width="61" height="36" rx="4" fill="#18796b" stroke="none"/>
+<rect x="204" y="404" width="61" height="84" rx="4" fill="#18796b" stroke="none"/>
+<rect x="283" y="440" width="61" height="48" rx="4" fill="#18796b" stroke="none"/>
+<rect x="362" y="476" width="61" height="12" rx="4" fill="#18796b" stroke="none"/>
+<rect x="441" y="452" width="61" height="36" rx="4" fill="#18796b" stroke="none"/>
+<rect x="520" y="428" width="61" height="60" rx="4" fill="#18796b" stroke="none"/>
+<rect x="599" y="392" width="61" height="96" rx="4" fill="#18796b" stroke="none"/>
+<rect x="678" y="452" width="61" height="36" rx="4" fill="#18796b" stroke="none"/>
+<rect x="757" y="464" width="61" height="24" rx="4" fill="#18796b" stroke="none"/>
+<rect x="836" y="440" width="61" height="48" rx="4" fill="#18796b" stroke="none"/>
+<rect x="915" y="416" width="61" height="72" rx="4" fill="#18796b" stroke="none"/>
+<text x="44" y="511" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">相鄰取樣新增丟棄封包，不代表攻擊者人數。</text>
+<rect x="24" y="540" width="992" height="73" rx="12" fill="#fff" stroke="#c3d0da"/>
+<text x="44" y="570" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="18" font-weight="700" text-anchor="start">設定完整性：異常數 / 基準總數（0 / 12 表示未發現基準差異）</text>
+<text x="44" y="597" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">新設定需複核；不代表感染。網路規則僅涵蓋 IPv4。</text>
+<text x="28" y="635" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT-VPS-Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+</svg>
