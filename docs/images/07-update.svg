@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-label="外掛版本與 GitHub 更新">
+<title>外掛版本與 GitHub 更新</title>
+<rect width="1040" height="430" fill="#edf3f8"/>
+<rect x="24" y="24" width="992" height="88" rx="12" fill="#145e55"/>
+<g font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif">
+<text x="48" y="63" fill="#fff" font-size="30" font-weight="700">外掛版本與 GitHub 更新</text>
+<text x="48" y="91" fill="#def2ee" font-size="17">版本檢查・發行簽章・自動更新</text>
+<rect x="24" y="130" width="992" height="244" rx="12" fill="#fff" stroke="#a6bdcf"/>
+<text x="48" y="166" fill="#075a9c" font-size="22" font-weight="700" text-decoration="underline">github.com/bili999005/BT_VPS_Security</text>
+<text x="48" y="206" fill="#12624e" font-size="23" font-weight="700">目前版本 V1.4.0</text>
+<text x="352" y="206" fill="#225f92" font-size="23" font-weight="700">遠端版本 V1.4.0</text>
+<text x="710" y="206" fill="#12624e" font-size="20" font-weight="700">簽章已驗證</text>
+<text x="48" y="247" fill="#173448" font-size="20">每 6 小時自動檢查與更新（僅簽章版本）</text>
+<rect x="912" y="226" width="64" height="30" rx="15" fill="#18796b"/>
+<circle cx="960" cy="241" r="12" fill="#fff"/>
+<rect x="48" y="268" width="146" height="43" rx="7" fill="#145e55"/><text x="121" y="295" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">檢查更新</text>
+<rect x="206" y="268" width="180" height="43" rx="7" fill="#d9e0e6"/><text x="296" y="295" fill="#465764" font-size="18" font-weight="700" text-anchor="middle">立即更新外掛</text>
+<text x="48" y="346" fill="#40596c" font-size="17">保留主機設定、威脅紀錄及隔離檔；更新後重新開啟外掛。</text>
+<text x="28" y="410" fill="#40596c" font-size="15">BT_VPS_Security v1.4.0 | 文件示意圖，非即時主機資料</text>
+</g></svg>

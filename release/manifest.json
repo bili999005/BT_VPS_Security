@@ -1,0 +1,9 @@
+{
+  "files": {
+    "payload/www/server/panel/plugin/vps_security/index.html": "1dcca7c52f10dbfd0a805787233ec73a10cfd66c7b1529287e4794713e481139",
+    "payload/www/server/panel/plugin/vps_security/info.json": "24e9a28d2308223efac3cb8c7926cfe3e5fd9e33f0b37782a6971ec2d024794f",
+    "payload/www/server/panel/plugin/vps_security/vps_security_main.py": "16fad00862b50f0e7317452247701f384a15142fbd70987155b4423df3f445f6"
+  },
+  "schema": 1,
+  "version": "1.4.0"
+}

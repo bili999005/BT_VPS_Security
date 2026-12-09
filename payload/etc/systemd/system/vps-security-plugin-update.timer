@@ -1,0 +1,9 @@
+[Unit]
+Description=BT VPS Security automatic signed version check
+[Timer]
+OnCalendar=*-*-* 03,09,15,21:25:00
+Persistent=true
+RandomizedDelaySec=120
+Unit=vps-security-plugin-update@auto.service
+[Install]
+WantedBy=timers.target

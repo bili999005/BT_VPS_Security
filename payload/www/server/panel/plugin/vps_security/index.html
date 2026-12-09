@@ -39,9 +39,28 @@
 #vpsc .ngx .tile b{font-size:22px;overflow-wrap:anywhere}
 #vpsc .ngx details{margin:8px 0;padding:8px;background:#edf3f7;border-radius:6px;overflow-wrap:anywhere}
 #vpsc .ngx summary{font-weight:700;cursor:pointer}
-#vpsc .incident button{margin:5px 4px 0 0}#vpsc .incident button.danger{background:#a3293a}#vpsc .incident button.secondary{background:#465d72}#vpsc .incident button.amber{background:#8a4b12}#vpsc .incident .path{font-size:14px}#vpsc .threat .tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}#vpsc .threat select{color:#17374c;background:#fff;border:1px solid #8da5b7;padding:8px;border-radius:6px;font-size:15px}</style>
-<div id="vpsc"><div class="hero"><div class="sub">SECURITY OPERATIONS CENTER · V1.3.0</div><h2>VPS 智慧安全防護</h2><div>病毒偵測、網站後門與系統完整性管理</div><div id="vpsc-refresh" class="sub">正在連線…</div></div>
-<div class="grid" id="vpsc-kpi"></div>
+#vpsc .incident button{margin:5px 4px 0 0}#vpsc .incident button.danger{background:#a3293a}#vpsc .incident button.secondary{background:#465d72}#vpsc .incident button.amber{background:#8a4b12}#vpsc .incident .path{font-size:14px}#vpsc .threat .tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}#vpsc .threat select{color:#17374c;background:#fff;border:1px solid #8da5b7;padding:8px;border-radius:6px;font-size:15px}
+#vpsc .update-panel{background:#f6fbff;border:1px solid #a6bdcf;border-radius:12px;padding:14px;margin-bottom:14px}
+#vpsc .update-panel h3{color:#174b77}#vpsc .repo-link{color:#075a9c;font-weight:750;text-decoration:underline;overflow-wrap:anywhere}
+#vpsc .version-line,#vpsc .update-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}
+#vpsc .version-line{font-weight:700}
+#vpsc .incident-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+#vpsc .incident-body{min-width:0}
+#vpsc .incident-ops{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:5px;max-width:205px;border-left:1px solid #dce5ec;padding-left:9px}
+#vpsc .incident-ops button{font-size:14px;margin:0;padding:7px 10px;min-height:37px;white-space:nowrap}
+#vpsc .incident-ops button.secondary{background:#365a7c}#vpsc .incident-ops button.amber{background:#99530b}#vpsc .incident-ops button.danger{background:#b42339}#vpsc .incident-ops button.safe{background:#126b54}
+#vpsc .incident-ops button:disabled{background:#e1e6eb;color:#566775}
+#vpsc .status-chip{display:inline-block;padding:1px 7px;border-radius:5px;font-size:14px;font-weight:750}
+#vpsc .before{color:#91460b;background:#fff1d9}#vpsc .after{color:#12624e;background:#e4f4e9}
+#vpsc .risk{color:#a32437;background:#ffe7e9}#vpsc .info{color:#225f92;background:#e3effa}
+#vpsc .incident .action.before,#vpsc .incident .action.after,#vpsc .incident .action.risk,#vpsc .incident .action.info{background:none}
+#vpsc .incident.done{border-left-color:#198261;background:#f8fffa}#vpsc .incident.ignored{border-left-color:#326b9a;background:#f8fbff}
+#vpsc .incident .detail{color:#91460b;font-weight:650}#vpsc .incident.high .detail{color:#a32437}#vpsc .incident.done .detail,#vpsc .incident.ignored .detail{color:#40586a}
+#vpsc .status-blue{color:#225f92!important}#vpsc td.good{color:#12624e;font-weight:700}#vpsc td.warn{color:#91460b;font-weight:700}#vpsc td.bad{color:#a32437;font-weight:700}
+@media(max-width:430px){#vpsc .incident-row{grid-template-columns:minmax(0,1fr) 82px;gap:6px}#vpsc .incident-ops{padding-left:5px;max-width:82px;justify-content:center}#vpsc .incident-ops button{width:100%;padding:5px 3px;font-size:13px}}
+</style>
+<div id="vpsc"><div class="hero"><div class="sub">SECURITY OPERATIONS CENTER · V1.4.0</div><h2>VPS 智慧安全防護</h2><div>病毒偵測、網站後門與系統完整性管理</div><div id="vpsc-refresh" class="sub">正在連線…</div></div>
+<div class="update-panel"><h3>外掛版本與 GitHub 更新</h3><a class="repo-link" href="https://github.com/bili999005/BT_VPS_Security" target="_blank" rel="noopener noreferrer">github.com/bili999005/BT_VPS_Security</a><div class="version-line"><span>目前版本：<b id="vpsc-version" class="good">V1.4.0</b></span><span>遠端版本：<b id="vpsc-latest" class="status-blue">尚未檢查</b></span><span id="vpsc-upstate"></span></div><label class="switch"><span>每 6 小時自動檢查與更新（僅簽章版本）</span><input type="checkbox" id="vpsc-upauto"></label><div class="update-controls"><button id="vpsc-upcheck">檢查更新</button><button id="vpsc-upapply">立即更新外掛</button></div><p id="vpsc-upmsg" role="status" class="muted"></p><div id="vpsc-upchecked" class="muted"></div><p class="muted">外掛更新與病毒碼更新各自獨立；保留主機設定、威脅紀錄與隔離檔。更新完成後重新開啟外掛。</p></div><div class="grid" id="vpsc-kpi"></div>
 <div class="threat"><h3>⚠ 威脅處理中心</h3><div class="summary" id="vpsc-threat-summary"></div><label class="switch"><span>確認感染的暫存檔自動隔離</span><input id="vpsc-auto" type="checkbox"></label><p class="muted">正式網站、資料庫、系統檔案不自動移除。可疑特徵需複核；隔離檔保留原始位置與 SHA256。</p><div class="tools"><button id="vpsc-bulk">一鍵安全清理</button><select id="vpsc-filter"><option value="open">未處理／待複核</option><option value="all">全部紀錄</option><option value="excluded">已排除</option><option value="quarantined">已隔離</option><option value="deleted">已刪除</option></select></div><p id="vpsc-threat-msg" role="status"></p><div id="vpsc-incidents"></div></div>
 <div class="panel"><h3>掃描控制中心</h3><div id="vpsc-actions"></div><p id="vpsc-phase"></p><div class="bar"><i id="vpsc-progress" style="width:0%"></i></div><div class="muted" id="vpsc-count"></div><p id="vpsc-msg" role="status"></p></div>
 <div class="twocol"><div class="panel"><h3>主機資源</h3><div id="vpsc-resource"></div><div class="muted">負載為 load average / 核心數，非即時 CPU 使用率。掃描限制：單核心 20%、RAM 2GB。</div></div><div class="panel"><h3>最近掃描命中趨勢</h3><div class="chart" id="vpsc-chart"></div><div class="muted">包含可疑特徵，並非確診病毒數量。</div></div></div>
@@ -60,7 +79,8 @@ function el(id){return root.querySelector('#vpsc-'+id)}
 function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function dt(x){return x?new Date(x*1000).toLocaleString('zh-TW'):'尚未更新'}
 function api(method,data,cb){bt_tools.send({url:'/plugin?action=a&name=vps_security&s='+method,data:data||{}},cb)}
-function table(head,rows){return '<table><thead><tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(row){return '<tr>'+row.map(function(x){return '<td>'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
+function tone(v){v=String(v==null?'':v);if(/失敗|異常|未通過|未啟用|未就緒|已中斷/.test(v))return 'bad';if(/待複核|需複核|部分完成|可疑|尚未|未確認|等待/.test(v))return 'warn';if(/已完成|已就緒|已隔離|已刪除|已排除|已還原|已掛載|通過|運作中|成功|設定存在|設定載入/.test(v))return 'good';return ''}
+function table(head,rows){return '<table><thead><tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(row){return '<tr>'+row.map(function(x){return '<td class="'+tone(x)+'">'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
 function act(method,data){el('msg').textContent='處理中…';api(method,data,function(r){el('msg').textContent=r.msg||'已送出';refresh()})}
 Object.keys(names).forEach(function(m){var b=document.createElement('button');b.innerHTML=ico(m)+names[m];b.onclick=function(){act('start',{mode:m})};el('actions').appendChild(b)});
 var stop=document.createElement('button');stop.innerHTML=ico('stop')+'停止掃描';stop.className='stop';stop.onclick=function(){act('stop',{})};el('actions').appendChild(stop);
@@ -85,7 +105,7 @@ var currentIncidents=[];
 function threatAct(op,id){
  var msgs={exclude:'只排除目前檔案雜湊與這項可疑特徵，確定？',unexclude:'取消排除？',quarantine:'隔離會移除原本路徑，可能影響網站功能，確定？',restore:'還原可能重新引入威脅，確定？',delete:'永久刪除隔離檔，無法復原，確定？',bulk:'只清理雜湊已確認的感染暫存檔，不會刪除正式網站或可疑檔案，確定？'};
  if(!confirm(msgs[op]))return;
- el('threat-msg').textContent='處理中…';api('incident_action',{operation:op,id:id||'',confirm:'1'},function(r){el('threat-msg').textContent=r.msg||'完成';refresh()});
+ el('threat-msg').textContent='處理中…';api('incident_action',{operation:op,id:id||'',confirm:'1'},function(r){el('threat-msg').className=r.status?'good':'bad';el('threat-msg').textContent=r.msg||'完成';refresh()});
 }
 el('bulk').onclick=function(){threatAct('bulk','')};
 el('filter').onchange=function(){renderThreats(currentIncidents)};
@@ -93,26 +113,37 @@ function renderThreats(items){
  currentIncidents=items;var mode=el('filter').value;
  var labels={review:'待複核',excluded:'已排除',quarantined:'已隔離',restored:'已還原',deleted:'已刪除',pending:'處理異常'};
  var selected=items.filter(function(x){return mode==='all'||(mode==='open'?['review','restored','pending'].indexOf(x.status)!==-1:x.status===mode)});
- function btn(x,op,label,cls){return '<button class="'+cls+'" data-op="'+op+'" data-id="'+esc(x.id)+'">'+label+'</button>'}
+ function btn(x,op,label,cls,disabled){return '<button class="'+cls+'" data-op="'+op+'" data-id="'+esc(x.id)+'"'+(disabled?' disabled title="請先隔離檔案，才可永久刪除"':'')+'>'+label+'</button>'}
  el('incidents').innerHTML=selected.length?selected.map(function(x){
- var buttons='',file=!!x.observed_sha;
- if(x.status==='review'||x.status==='restored'){if(file&&x.severity!=='high')buttons+=btn(x,'exclude','排除','secondary');if(file)buttons+=btn(x,'quarantine','隔離','amber')}
- if(x.status==='excluded')buttons+=btn(x,'unexclude','取消排除','secondary');
- if(x.status==='quarantined')buttons+=btn(x,'restore','還原','secondary')+btn(x,'delete','永久刪除','danger');
- return '<div class="incident '+(x.severity==='high'?'high':'')+'"><strong>'+esc(x.kind)+'</strong> · '+esc(labels[x.status]||x.status)+'<div class="path">'+esc(x.path)+'</div><div>'+esc(x.detail)+'</div><div class="action">'+esc(x.action)+'</div><div class="muted">最後發現：'+esc(dt(x.last))+'</div>'+buttons+'</div>'
- }).join(''):'<p>此分類沒有紀錄</p>';
+ var buttons='',file=!!x.observed_sha,done=['quarantined','deleted'].indexOf(x.status)!==-1,ignored=x.status==='excluded';
+ var color=done?'after':ignored?'info':x.status==='pending'||x.severity==='high'?'risk':x.status==='restored'?'info':'before';
+ if(x.status==='review'||x.status==='restored'){if(file&&x.severity!=='high')buttons+=btn(x,'exclude','排除','secondary');if(file)buttons+=btn(x,'quarantine','隔離','amber')+btn(x,'delete','刪除','danger',true)}
+ if(ignored)buttons+=btn(x,'unexclude','取消排除','secondary');
+ if(x.status==='quarantined')buttons+=btn(x,'restore','還原','safe')+btn(x,'delete','永久刪除','danger');
+ return '<div class="incident incident-row '+(x.severity==='high'?'high ':'')+(done?'done ':ignored?'ignored ':'')+'"><div class="incident-body"><strong>'+esc(x.kind)+'</strong> <span class="status-chip '+color+'">'+esc(labels[x.status]||x.status)+'</span><div class="path">'+esc(x.path)+'</div><div class="detail">'+esc(x.detail)+'</div><div class="action '+color+'">'+esc(x.action)+'</div><div class="muted">最後發現：'+esc(dt(x.last))+(x.acted?' · 處理：'+esc(dt(x.acted)):'')+'</div></div><div class="incident-ops">'+(buttons||'<span class="status-chip '+color+'">'+esc(labels[x.status]||x.status)+'</span>')+'</div></div>'
+ }).join(''):'<p class="good">此分類沒有紀錄</p>';
  Array.from(el('incidents').querySelectorAll('[data-op]')).forEach(function(b){b.onclick=function(){threatAct(b.getAttribute('data-op'),b.getAttribute('data-id'))}});
 }
+function updateAct(method,data){el('upmsg').className='status-blue';el('upmsg').textContent='已送出，等待版本檢查…';api(method,data,function(r){el('upmsg').className=r.status?'good':'bad';el('upmsg').textContent=r.msg||'請查看更新狀態';refresh()})}
+el('upcheck').onclick=function(){updateAct('plugin_update',{operation:'check'})};
+el('upapply').onclick=function(){if(confirm('安裝已驗證簽章的新版本？更新完成後需重新開啟外掛。'))updateAct('plugin_update',{operation:'apply',confirm:'1'})};
+el('upauto').onchange=function(){updateAct('plugin_update_config',{enabled:el('upauto').checked?'1':'0'})};
+function renderUpdate(r){
+ var u=r.plugin_update||{},states={current:['已是最新版','good'],available:['有新版本','warn'],updated:['更新成功','good'],checking:['檢查中','status-blue'],error:['更新失敗／延後','bad']},st=states[u.state]||['尚未檢查','status-blue'];
+ el('version').textContent='V'+(r.plugin_version||'1.4.0');el('latest').textContent=u.latest?'V'+u.latest:'尚未檢查';el('upstate').textContent=st[0];el('upstate').className=st[1];el('upauto').checked=!!r.plugin_auto;
+ el('upchecked').textContent=(u.checked?'最後檢查：'+dt(u.checked)+' · ':'')+(u.message||'')+(u.signature_ok?' · 發行簽章已驗證':'');
+ el('upcheck').disabled=u.state==='checking';el('upapply').disabled=u.state==='checking'||u.state==='current'||u.state==='updated';
+}
 function render(r){if(!r||!r.status||!r.scan){el('refresh').textContent='無法取得掃描狀態';return}
-renderNginx(r);var s=r.scan,f=s.findings||[],h=r.history||[],hits=s.hits||0;
+renderUpdate(r);renderNginx(r);var s=r.scan,f=s.findings||[],h=r.history||[],hits=s.hits||0;
 var incidents=r.incidents||[],high=incidents.filter(function(x){return x.severity==='high'&&['review','pending','restored'].indexOf(x.status)!==-1}).length,quarantined=incidents.filter(function(x){return x.status==='quarantined'}).length;
 el('auto').checked=!!r.auto_response;
-el('threat-summary').innerHTML='<span class="bad">高風險 '+high+'</span><span class="warn">待複核 '+incidents.filter(function(x){return x.severity!=='high'&&x.status==='review'}).length+'</span><span class="good">已隔離 '+quarantined+'</span>';
+el('threat-summary').innerHTML='<span class="bad">高風險 '+high+'</span><span class="warn">待複核 '+incidents.filter(function(x){return x.severity!=='high'&&x.status==='review'}).length+'</span><span class="good">已隔離 '+quarantined+'</span><span class="status-blue">已排除 '+incidents.filter(function(x){return x.status==='excluded'}).length+'</span><span class="good">已刪除 '+incidents.filter(function(x){return x.status==='deleted'}).length+'</span>';
 renderThreats(incidents);
 el('audit').innerHTML=table(['時間','操作','結果'],(r.actions||[]).slice().reverse().map(function(x){return [dt(x.time),({exclude:'排除',unexclude:'取消排除',quarantine:'隔離',restore:'還原',delete:'刪除',bulk:'一鍵清理'})[x.action]||x.action,x.path+' · '+x.result]}));
 var bk=r.backup||{};el('backup').innerHTML=table(['項目','內容'],[['救援包',bk.path||'尚未建立'],['版本',bk.version||'—'],['SHA256',bk.sha256||'—']]);
 el('refresh').textContent='最後更新 '+new Date().toLocaleTimeString('zh-TW');
-el('kpi').innerHTML=[['掃描狀態',states[s.state]||s.state,s.state==='partial'||s.state==='interrupted'?'warn':''],['本次特徵命中',s.state==='never'?'—':hits,hits?'warn':''],['Maldet 病毒庫',r.db?'已就緒':'尚未就緒',r.db?'good':'bad'],['SSH 防護',r.fail2ban==='active'?'運作中':'未啟用',r.fail2ban==='active'?'good':'bad']].map(function(a){return '<div class="tile"><div class="muted">'+esc(a[0])+'</div><b class="'+esc(a[2]||'')+'">'+esc(a[1])+'</b></div>'}).join('');
+el('kpi').innerHTML=[['掃描狀態',states[s.state]||s.state,s.state==='partial'||s.state==='interrupted'?'warn':s.state==='running'?'status-blue':'good'],['本次特徵命中',s.state==='never'?'—':hits,hits?'warn':''],['Maldet 病毒庫',r.db?'已就緒':'尚未就緒',r.db?'good':'bad'],['SSH 防護',r.fail2ban==='active'?'運作中':'未啟用',r.fail2ban==='active'?'good':'bad']].map(function(a){return '<div class="tile"><div class="muted">'+esc(a[0])+'</div><b class="'+esc(a[2]||'')+'">'+esc(a[1])+'</b></div>'}).join('');
 el('phase').textContent=(names[s.mode]||'')+' · '+(s.phase||'尚未啟動');
 var percent=s.total?Math.min(100,Math.round(100*s.done/s.total)):0;el('progress').style.width=(s.state==='running'&&s.phase!=='網站特徵掃描'?'0':percent)+'%';
 el('count').textContent='網站檔案 '+(s.done||0)+' / '+(s.total||0)+'；其他引擎不提供精確進度。';

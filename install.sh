@@ -7,7 +7,7 @@ cd "$(dirname "$0")"; PACKAGE="$PWD"
 command -v apt-get >/dev/null || { echo '僅支援 Debian/Ubuntu 類系統'; exit 1; }
 [ ! -e /opt/vps-security/scan.py ] || { echo '已存在外掛；此包僅供乾淨主機安裝，勿覆蓋正式安裝'; exit 1; }
 sha256sum -c SHA256SUMS
-apt-get install -y --no-install-recommends python3 yara rkhunter chkrootkit curl ca-certificates iptables
+apt-get install -y --no-install-recommends python3 yara rkhunter chkrootkit curl ca-certificates iptables openssl
 [ ! -e /usr/local/sbin/maldet ] || { echo '既有 Maldet，請先人工檢查版本及設定'; exit 1; }
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
@@ -39,6 +39,6 @@ PY
 python3 /opt/vps-security/db-status.py
 python3 -m py_compile /opt/vps-security/*.py
 systemctl daemon-reload
-systemctl enable --now vps-security-{db,web,rootkit,full,docker,process}.timer
+systemctl enable --now vps-security-{db,web,rootkit,full,docker,process,plugin-update}.timer
 echo '防毒安裝完成；Nginx 網路規則因主機 IP/網卡可能不同，尚未啟用。請閱讀 README.txt。'
 echo '寶塔首頁重新整理。若首頁已滿，需從軟體商店的第三方外掛入口管理。'

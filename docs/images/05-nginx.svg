@@ -41,5 +41,5 @@
 <rect x="24" y="540" width="992" height="73" rx="12" fill="#fff" stroke="#c3d0da"/>
 <text x="44" y="570" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="18" font-weight="700" text-anchor="start">設定完整性：異常數 / 基準總數（0 / 12 表示未發現基準差異）</text>
 <text x="44" y="597" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">新設定需複核；不代表感染。網路規則僅涵蓋 IPv4。</text>
-<text x="28" y="635" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+<text x="28" y="635" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.4.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
 </svg>

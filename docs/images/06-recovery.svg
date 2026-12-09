@@ -20,5 +20,5 @@
 <rect x="50" y="455" width="940" height="76" rx="12" fill="#fff" stroke="#c3d0da"/>
 <text x="72" y="485" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="23" font-weight="700" text-anchor="start">核對網路防護</text>
 <text x="72" y="513" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">確認新網卡、IPv4、管理埠及 Cloudflare 規則後另行啟用</text>
-<text x="28" y="580" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+<text x="28" y="580" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.4.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
 </svg>

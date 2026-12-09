@@ -1,4 +1,4 @@
-VPS 智慧安全防護 V1.3.0 重裝救援包
+VPS 智慧安全防護 V1.4.0 重裝救援包
 1. Ubuntu/Debian + 寶塔 Linux 面板（原環境 13.2.0）安裝後，以 ROOT 解壓，bash install.sh。
 2. 安裝腳本重新下載固定版本 Maldet 2.0.1 並核對 SHA256，取得最新官方病毒庫；需要網路。
 3. Nginx / IPv4 連線防護：先確認乾淨的 Nginx 設定、管理埠及 Cloudflare 網段仍適用，且有主機控制台救援能力，再執行 bash enable-nginx.sh 實際網卡 實際IPv4 APPROVE-CLEAN-NGINX。

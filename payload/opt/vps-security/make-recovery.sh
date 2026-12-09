@@ -6,7 +6,8 @@ mkdir -p "$OUT"
 tmp=$(mktemp -d "$OUT/.build.XXXXXX")
 trap 'rm -rf "$tmp"' EXIT
 mkdir -p "$tmp/payload/opt/vps-security/nginx" "$tmp/payload/www/server/panel/plugin/vps_security" "$tmp/payload/etc/systemd/system" "$tmp/payload/usr/local/sbin"
-cp /opt/vps-security/{manage,respond,scan,malware,db-status,nginx-check}.py "$tmp/payload/opt/vps-security/"
+cp /opt/vps-security/{manage,respond,scan,malware,db-status,nginx-check,updater}.py "$tmp/payload/opt/vps-security/"
+cp /opt/vps-security/update-public.pem "$tmp/payload/opt/vps-security/"
 cp /opt/vps-security/nginx/{guard,web-flood,early-web,panel-port}.sh "$tmp/payload/opt/vps-security/nginx/"
 cp /www/server/panel/plugin/vps_security/{info.json,index.html,vps_security_main.py,icon.svg,icon.png,uninstall.sh} "$tmp/payload/www/server/panel/plugin/vps_security/"
 cp /etc/systemd/system/vps-security-*.service /etc/systemd/system/vps-security-*.timer "$tmp/payload/etc/systemd/system/"
@@ -22,7 +23,7 @@ cd "$(dirname "$0")"
 command -v apt-get >/dev/null || { echo '僅支援 Debian/Ubuntu 類系統'; exit 1; }
 [ ! -e /opt/vps-security/scan.py ] || { echo '已存在外掛；此包僅供乾淨主機安裝，勿覆蓋正式安裝'; exit 1; }
 sha256sum -c SHA256SUMS
-apt-get install -y --no-install-recommends python3 yara rkhunter chkrootkit curl ca-certificates iptables
+apt-get install -y --no-install-recommends python3 yara rkhunter chkrootkit curl ca-certificates iptables openssl
 [ ! -e /usr/local/sbin/maldet ] || { echo '既有 Maldet，請先人工檢查版本及設定'; exit 1; }
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
@@ -54,7 +55,7 @@ PY
 python3 /opt/vps-security/db-status.py
 python3 -m py_compile /opt/vps-security/*.py
 systemctl daemon-reload
-systemctl enable --now vps-security-{db,web,rootkit,full,docker,process}.timer
+systemctl enable --now vps-security-{db,web,rootkit,full,docker,process,plugin-update}.timer
 echo '防毒安裝完成；Nginx 網路規則因主機 IP/網卡可能不同，尚未啟用。請閱讀 README.txt。'
 echo '寶塔首頁重新整理。若首頁已滿，需從軟體商店的第三方外掛入口管理。'
 INSTALL
@@ -95,7 +96,7 @@ systemctl enable --now vps-security-nginx.timer
 systemctl start vps-security-nginx.service
 ENABLE
 cat > "$tmp/README.txt" <<'README'
-VPS 智慧安全防護 V1.3.0 重裝救援包
+VPS 智慧安全防護 V1.4.0 重裝救援包
 1. Ubuntu/Debian + 寶塔 Linux 面板（原環境 13.2.0）安裝後，以 ROOT 解壓，bash install.sh。
 2. 安裝腳本重新下載固定版本 Maldet 2.0.1 並核對 SHA256，取得最新官方病毒庫；需要網路。
 3. Nginx / IPv4 連線防護：先確認乾淨的 Nginx 設定、管理埠及 Cloudflare 網段仍適用，且有主機控制台救援能力，再執行 bash enable-nginx.sh 實際網卡 實際IPv4 APPROVE-CLEAN-NGINX。
@@ -108,7 +109,7 @@ chmod 700 "$tmp/install.sh" "$tmp/enable-nginx.sh"
 # include builder for future upgrades and authenticated export
 cp /opt/vps-security/make-recovery.sh "$tmp/payload/opt/vps-security/"
 (cd "$tmp"; find payload install.sh enable-nginx.sh README.txt -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
-file="$OUT/VPS_Security_v1.3.0_recovery.tar.gz"
+file="$OUT/VPS_Security_v1.4.0_recovery.tar.gz"
 tar -C "$tmp" -czf "$file.tmp" .
 mv "$file.tmp" "$file"
 sha256sum "$file" > "$file.sha256"
@@ -116,6 +117,6 @@ python3 - "$file" <<'PY'
 import sys,json,hashlib,time,os
 from pathlib import Path
 f=Path(sys.argv[1]);p=Path('/var/lib/vps-security/backup-info.json')
-d={'path':str(f),'version':'1.3.0','sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'bytes':f.stat().st_size,'created':int(time.time())}
+d={'path':str(f),'version':'1.4.0','sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'bytes':f.stat().st_size,'created':int(time.time())}
 p.write_text(json.dumps(d));os.chmod(p,0o600);print(d)
 PY

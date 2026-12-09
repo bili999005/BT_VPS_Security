@@ -61,5 +61,5 @@
 <rect x="894" y="510" width="30" height="70" rx="4" fill="#18796b" stroke="none"/>
 <rect x="937" y="545" width="30" height="35" rx="4" fill="#18796b" stroke="none"/>
 <text x="542" y="598" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="14" font-weight="400" text-anchor="start">命中包含可疑特徵，並非確診數量</text>
-<text x="28" y="630" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+<text x="28" y="630" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.4.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
 </svg>

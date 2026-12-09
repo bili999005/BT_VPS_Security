@@ -1,5 +1,8 @@
 #!/bin/bash
 set -e
+systemctl disable --now vps-security-plugin-update.timer || true
+for mode in check apply auto; do systemctl stop "vps-security-plugin-update@$mode.service" || true; done
+rm -f /etc/systemd/system/vps-security-plugin-update.timer /etc/systemd/system/vps-security-plugin-update@.service
 # The integrated Nginx protection stays enabled after UI uninstall to avoid weakening the host.
 # Network rules must be explicitly migrated or disabled separately.
 for m in web rootkit full docker process db; do systemctl disable --now "vps-security-$m.timer" || true; done

@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img" aria-label="威脅處理操作">
 <title>威脅處理操作</title>
-<defs><linearGradient id="hero"><stop stop-color="#102b42"/><stop offset="1" stop-color="#17645f"/></linearGradient></defs>
-<rect x="0" y="0" width="1040" height="660" rx="0" fill="#edf3f8" stroke="none"/>
-<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none"/>
+<defs><linearGradient id="hero"><stop stop-color="#102b42" /><stop offset="1" stop-color="#17645f" /></linearGradient></defs>
+<rect x="0" y="0" width="1040" height="660" rx="0" fill="#edf3f8" stroke="none" />
+<rect x="24" y="24" width="992" height="96" rx="12" fill="url(#hero)" stroke="none" />
 <text x="48" y="64" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="31" font-weight="700" text-anchor="start">威脅處理操作</text>
 <text x="48" y="95" fill="#e1f2f2" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">排除、隔離、還原、永久刪除與一鍵安全清理</text>
-<rect x="24" y="138" width="992" height="450" rx="12" fill="#fff4f4" stroke="#a3293a"/>
+<rect x="24" y="138" width="992" height="450" rx="12" fill="#fff4f4" stroke="#a3293a" />
 <text x="44" y="176" fill="#a3293a" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="25" font-weight="700" text-anchor="start">威脅處理中心</text>
 <text x="44" y="211" fill="#a3293a" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="22" font-weight="700" text-anchor="start">高風險 1　　待複核 1　　已隔離 1</text>
-<rect x="44" y="230" width="185" height="42" rx="7" fill="#145e55" stroke="none"/>
+<rect x="44" y="230" width="185" height="42" rx="7" fill="#145e55" stroke="none" />
 <text x="136.5" y="257" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">一鍵安全清理</text>
-<rect x="244" y="230" width="230" height="42" rx="7" fill="#fff" stroke="#c3d0da"/>
+<rect x="244" y="230" width="230" height="42" rx="7" fill="#fff" stroke="#c3d0da" />
 <text x="258" y="257" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="400" text-anchor="start">未處理／待複核 ▾</text>
-<rect x="44" y="291" width="952" height="132" rx="12" fill="#fff" stroke="#c3d0da"/>
-<rect x="44" y="291" width="6" height="132" rx="3" fill="#8a4b12" stroke="none"/>
+<rect x="44" y="291" width="952" height="132" rx="12" fill="#fff" stroke="#c3d0da" />
+<rect x="44" y="291" width="6" height="132" rx="3" fill="#8a4b12" stroke="none" />
 <text x="64" y="317" fill="#8a4b12" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="20" font-weight="700" text-anchor="start">可疑 · 待複核</text>
 <text x="64" y="345" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="18" font-weight="400" text-anchor="start">/www/wwwroot/example.invalid/demo.php</text>
 <text x="64" y="371" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">尚未確認感染，需複核</text>
-<rect x="64" y="377" width="100" height="42" rx="7" fill="#465d72" stroke="none"/>
-<text x="114.0" y="404" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">排除</text>
-<rect x="176" y="377" width="100" height="42" rx="7" fill="#8a4b12" stroke="none"/>
-<text x="226.0" y="404" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">隔離</text>
-<rect x="44" y="433" width="952" height="132" rx="12" fill="#fff" stroke="#c3d0da"/>
-<rect x="44" y="433" width="6" height="132" rx="3" fill="#a3293a" stroke="none"/>
+<rect x="700" y="342" width="100" height="42" rx="7" fill="#465d72" stroke="none" />
+<text x="750" y="369" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">排除</text>
+<rect x="810" y="342" width="100" height="42" rx="7" fill="#8a4b12" stroke="none" />
+<text x="860" y="369" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">隔離</text>
+<rect x="44" y="433" width="952" height="132" rx="12" fill="#fff" stroke="#c3d0da" />
+<rect x="44" y="433" width="6" height="132" rx="3" fill="#a3293a" stroke="none" />
 <text x="64" y="459" fill="#a3293a" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="20" font-weight="700" text-anchor="start">病毒特徵命中 · 已隔離</text>
 <text x="64" y="487" fill="#173448" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="18" font-weight="400" text-anchor="start">/var/tmp/example-sample</text>
 <text x="64" y="513" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="16" font-weight="400" text-anchor="start">隔離後才可還原或永久刪除</text>
-<rect x="64" y="519" width="100" height="42" rx="7" fill="#465d72" stroke="none"/>
-<text x="114.0" y="546" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">還原</text>
-<rect x="176" y="519" width="145" height="42" rx="7" fill="#a3293a" stroke="none"/>
-<text x="248.5" y="546" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">永久刪除</text>
+<rect x="700" y="484" width="100" height="42" rx="7" fill="#465d72" stroke="none" />
+<text x="750" y="511" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">還原</text>
+<rect x="810" y="484" width="145" height="42" rx="7" fill="#a3293a" stroke="none" />
+<text x="882" y="511" fill="#fff" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="middle">永久刪除</text>
 <text x="44" y="615" fill="#a3293a" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="17" font-weight="700" text-anchor="start">注意：一鍵清理只處理符合條件的感染暫存檔；正式網站不盲目刪除。</text>
-<text x="28" y="640" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.3.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
+<text x="28" y="640" fill="#40596c" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" font-size="15" font-weight="400" text-anchor="start">BT_VPS_Security v1.4.0  |  文件示意圖・所有畫面資料為範例，非即時主機資料</text>
 </svg>

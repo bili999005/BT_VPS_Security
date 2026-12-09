@@ -1,0 +1,10 @@
+[Unit]
+Description=BT VPS Security signed plugin update (%i)
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/vps-security/updater.py %i
+Nice=15
+CPUQuota=20%
+MemoryMax=256M
+TimeoutStartSec=300
+UMask=0077
