@@ -1,0 +1,8 @@
+[Unit]
+Description=Maldet independent signature database refresh
+[Timer]
+OnCalendar=*-*-* 10,16,22:15:00
+OnCalendar=*-*-* 04:15:00
+RandomizedDelaySec=60
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,6 @@
+[Unit]
+Description=Maldet signature update schedule
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vps-security-start update
+SuccessExitStatus=1

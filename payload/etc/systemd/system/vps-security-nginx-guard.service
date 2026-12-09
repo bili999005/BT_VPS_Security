@@ -1,0 +1,10 @@
+[Unit]
+Description=VPS Security managed web and panel firewall protection
+Wants=network-online.target
+After=network-online.target bt.service BT-FirewallServices.service bt_ipfilter.service
+[Service]
+Type=oneshot
+ExecStart=/opt/vps-security/nginx/guard.sh
+RemainAfterExit=yes
+[Install]
+WantedBy=multi-user.target

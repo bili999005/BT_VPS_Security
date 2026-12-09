@@ -1,0 +1,8 @@
+[Unit]
+Description=VPS security process schedule
+[Timer]
+OnCalendar=minutely
+RandomizedDelaySec=15
+Persistent=true
+[Install]
+WantedBy=timers.target

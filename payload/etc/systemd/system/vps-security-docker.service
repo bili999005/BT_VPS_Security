@@ -1,0 +1,6 @@
+[Unit]
+Description=Schedule VPS security docker
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vps-security-start docker
+SuccessExitStatus=1

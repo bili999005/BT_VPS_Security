@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case "${1:-}" in quick|web|full|rootkit|docker|virus|process|update) ;; *) exit 2;; esac
+exec 9>/var/lib/vps-security/start.lock
+flock -n 9 || exit 1
+if systemctl is-active --quiet vps-security-scan.service; then echo '掃描正在執行'; exit 1; fi
+printf '%s\n' "$1" > /var/lib/vps-security/mode
+systemctl start --no-block vps-security-scan.service

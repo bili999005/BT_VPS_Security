@@ -1,0 +1,11 @@
+[Unit]
+Description=VPS Security Nginx integrity and firewall monitor
+After=vps-security-nginx-guard.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/vps-security/nginx-check.py
+Nice=15
+CPUQuota=20%
+MemoryMax=256M
+TimeoutStartSec=180
+UMask=0077

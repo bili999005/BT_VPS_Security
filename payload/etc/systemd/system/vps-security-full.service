@@ -1,0 +1,6 @@
+[Unit]
+Description=Schedule VPS security full
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vps-security-start full
+SuccessExitStatus=1

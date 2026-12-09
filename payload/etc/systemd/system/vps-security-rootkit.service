@@ -1,0 +1,6 @@
+[Unit]
+Description=Schedule VPS security rootkit
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vps-security-start rootkit
+SuccessExitStatus=1

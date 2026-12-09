@@ -1,0 +1,130 @@
+<style>
+#vpsc{font:14px/1.6 system-ui,sans-serif;color:#193247;background:#f1f5f9;padding:20px;min-width:300px;max-height:76vh;overflow:auto}#vpsc *{box-sizing:border-box}#vpsc .hero{background:linear-gradient(120deg,#102c42,#17645f);color:white;border-radius:15px;padding:22px;margin-bottom:14px}#vpsc h2{font-size:25px;margin:0 0 6px;color:inherit}#vpsc h3{font-size:16px;margin:0 0 12px;color:#193247}#vpsc .sub{opacity:.75;font-size:12px}#vpsc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-bottom:12px}#vpsc .tile,#vpsc .panel{background:white;border:1px solid #e1e8ed;border-radius:12px;padding:14px;box-shadow:0 2px 5px #18334709}#vpsc .tile b{display:block;font-size:23px;color:#18796b}#vpsc .panel{margin-bottom:12px}#vpsc button{border:0;background:#176b63;color:#fff;padding:8px 14px;border-radius:7px;margin:3px;cursor:pointer;font-weight:600}#vpsc button.stop{background:#a94343}#vpsc button:disabled{opacity:.45;cursor:default}#vpsc .bar{background:#e5edf0;border-radius:9px;height:10px;overflow:hidden;margin:5px 0 10px}#vpsc .bar i{display:block;background:linear-gradient(90deg,#199b88,#6fc7b1);height:100%;transition:width .3s}#vpsc .track{display:flex;align-items:center;gap:10px;margin:7px 0}#vpsc .track span{width:100px}#vpsc .track .bar{flex:1;margin:0}#vpsc .track b{width:55px;text-align:right}#vpsc table{width:100%;border-collapse:collapse;font-size:12px;table-layout:auto}#vpsc th,#vpsc td{text-align:left;padding:8px;border-bottom:1px solid #e8edf0;overflow-wrap:anywhere}#vpsc th{color:#617484}#vpsc .warn{color:#a65c13}#vpsc .bad{color:#b63d42}#vpsc .good{color:#18796b}#vpsc .muted{color:#647888}#vpsc .chart{display:flex;align-items:flex-end;gap:5px;height:100px;border-bottom:1px solid #dbe4ea;padding:0 5px}#vpsc .chart i{flex:1;max-width:40px;background:#2a9b8a;border-radius:4px 4px 0 0;min-height:3px}#vpsc .switch{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #edf2f5}#vpsc input{accent-color:#168575}#vpsc .uiico{width:17px;height:17px;vertical-align:-3px;margin-right:7px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#vpsc .twocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:650px){#vpsc .twocol{grid-template-columns:1fr}}
+
+#vpsc{font-size:16px;line-height:1.65;color:#152d40;background:#e8eff5;padding:16px}
+#vpsc .hero{background:linear-gradient(120deg,#102b42,#13534f);color:#fff;padding:20px}
+#vpsc .hero .sub{opacity:1;color:#e2f4f5;font-size:14px}
+#vpsc h2{font-size:27px;font-weight:750}
+#vpsc h3{font-size:19px;font-weight:750;color:#183448}
+#vpsc .muted{color:#40586a;font-size:14px}
+#vpsc .tile{padding:13px;background:#fff;border-color:#c3d0da}
+#vpsc .tile b{font-size:23px;color:#145e53}
+#vpsc .tile b.warn{color:#9b4409}
+#vpsc .tile b.bad{color:#ad2639}
+#vpsc .panel{border-color:#c3d0da;padding:14px}
+#vpsc button{font-size:15px;min-height:42px;font-weight:700;background:#145e55}
+#vpsc button.stop{background:#a3293a}
+#vpsc button:disabled{opacity:1;color:#465764;background:#d9e0e6}
+#vpsc th,#vpsc td{font-size:14px;line-height:1.55;padding:9px 6px;color:#20394c}
+#vpsc th{background:#e7eff5;font-weight:700;color:#28465b}
+#vpsc .warn{color:#91460b}
+#vpsc .bad{color:#a32437}
+#vpsc .good{color:#12624e}
+#vpsc .bar{height:12px;background:#d6e2e9}
+#vpsc .uiico{width:19px;height:19px}
+#vpsc .grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+
+#vpsc .threat{border:2px solid #ad2639;background:#fff4f4;border-radius:12px;padding:15px;margin-bottom:14px}
+#vpsc .threat h3{color:#8c1830;font-size:21px}
+#vpsc .incident{background:#fff;border:1px solid #d0dae2;border-left:6px solid #b76813;padding:12px;margin:9px 0;border-radius:8px;overflow-wrap:anywhere}
+#vpsc .incident.high{border-left-color:#b52338;background:#fff}
+#vpsc .incident strong{font-size:17px;color:#8b2535}#vpsc .incident .path{font-family:monospace;font-size:14px;color:#193247;word-break:break-all}
+#vpsc .incident .action{font-weight:700;color:#185b50}#vpsc .threat .muted{color:#5e3540}
+#vpsc .threat .summary{display:flex;gap:12px;flex-wrap:wrap;font-weight:700;font-size:17px}
+
+#vpsc .ngx{border:1px solid #9ab8c4;background:#fff;border-radius:12px;padding:16px;margin:12px 0}
+#vpsc .ngx h3{font-size:21px;color:#16394b}
+#vpsc .ngxchart{display:flex;align-items:flex-end;gap:4px;height:112px;border-bottom:2px solid #b2c8d4;padding:5px 0}
+#vpsc .ngxchart i{flex:1;display:block;min-width:4px;background:#18796b;border-radius:4px 4px 0 0}
+#vpsc .ngx .tile b{font-size:22px;overflow-wrap:anywhere}
+#vpsc .ngx details{margin:8px 0;padding:8px;background:#edf3f7;border-radius:6px;overflow-wrap:anywhere}
+#vpsc .ngx summary{font-weight:700;cursor:pointer}
+#vpsc .incident button{margin:5px 4px 0 0}#vpsc .incident button.danger{background:#a3293a}#vpsc .incident button.secondary{background:#465d72}#vpsc .incident button.amber{background:#8a4b12}#vpsc .incident .path{font-size:14px}#vpsc .threat .tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}#vpsc .threat select{color:#17374c;background:#fff;border:1px solid #8da5b7;padding:8px;border-radius:6px;font-size:15px}</style>
+<div id="vpsc"><div class="hero"><div class="sub">SECURITY OPERATIONS CENTER · V1.3.0</div><h2>VPS 智慧安全防護</h2><div>病毒偵測、網站後門與系統完整性管理</div><div id="vpsc-refresh" class="sub">正在連線…</div></div>
+<div class="grid" id="vpsc-kpi"></div>
+<div class="threat"><h3>⚠ 威脅處理中心</h3><div class="summary" id="vpsc-threat-summary"></div><label class="switch"><span>確認感染的暫存檔自動隔離</span><input id="vpsc-auto" type="checkbox"></label><p class="muted">正式網站、資料庫、系統檔案不自動移除。可疑特徵需複核；隔離檔保留原始位置與 SHA256。</p><div class="tools"><button id="vpsc-bulk">一鍵安全清理</button><select id="vpsc-filter"><option value="open">未處理／待複核</option><option value="all">全部紀錄</option><option value="excluded">已排除</option><option value="quarantined">已隔離</option><option value="deleted">已刪除</option></select></div><p id="vpsc-threat-msg" role="status"></p><div id="vpsc-incidents"></div></div>
+<div class="panel"><h3>掃描控制中心</h3><div id="vpsc-actions"></div><p id="vpsc-phase"></p><div class="bar"><i id="vpsc-progress" style="width:0%"></i></div><div class="muted" id="vpsc-count"></div><p id="vpsc-msg" role="status"></p></div>
+<div class="twocol"><div class="panel"><h3>主機資源</h3><div id="vpsc-resource"></div><div class="muted">負載為 load average / 核心數，非即時 CPU 使用率。掃描限制：單核心 20%、RAM 2GB。</div></div><div class="panel"><h3>最近掃描命中趨勢</h3><div class="chart" id="vpsc-chart"></div><div class="muted">包含可疑特徵，並非確診病毒數量。</div></div></div>
+<div class="ngx"><h3>Nginx 與網路防護中心</h3><div class="grid" id="vpsc-ngx-kpi"></div><div id="vpsc-ngx-controls"><button id="vpsc-ngx-check">立即安全檢查</button><label class="switch"><span>每 5 分鐘自動巡檢及缺失規則恢復</span><input type="checkbox" id="vpsc-ngx-auto"></label></div><p id="vpsc-ngx-msg" role="status"></p><h3>最近攔截封包趨勢</h3><div class="ngxchart" id="vpsc-ngx-chart"></div><p class="muted" id="vpsc-ngx-note"></p><div id="vpsc-ngx-status"></div><div id="vpsc-ngx-issues"></div></div>
+<div class="twocol"><div class="panel"><h3>自動防護排程</h3><div id="vpsc-timers"></div><p class="muted">同時只執行一項掃描；忙碌時略過該次排程。</p></div><div class="panel"><h3>偵測引擎與防護</h3><div id="vpsc-engines"></div><p class="muted">不自動刪除或隔離正式服務檔案。</p></div></div>
+<div class="panel"><h3>本次掃描發現</h3><div id="vpsc-findings"></div><div id="vpsc-errors" class="warn"></div></div><div class="panel"><h3>威脅處理稽核紀錄</h3><div id="vpsc-audit"></div></div><div class="panel"><h3>外掛重裝與救援</h3><div id="vpsc-backup"></div><p class="muted">救援包應另存至電腦。重裝後先安裝寶塔，再以 ROOT 解壓並執行 install.sh；新主機的網路防護須依實際 IP 與網卡重新核對。</p></div><div class="panel"><h3>掃描歷史紀錄</h3><div id="vpsc-history"></div></div></div>
+<script>
+(function(){
+var root=document.getElementById('vpsc'),timer,busy=false;
+var names={quick:'快速掃描',web:'網站掃描',full:'廣範圍掃描',rootkit:'木馬後門',docker:'Docker 程序',virus:'病毒掃描',process:'異常程序',update:'更新病毒碼'};
+var states={never:'尚未掃描',running:'掃描中',completed:'已完成',partial:'部分完成',interrupted:'已中斷'};
+var intervals={web:'每小時',rootkit:'每日',full:'每週',docker:'每日',process:'每分鐘'};
+var icons={quick:'M13 2 4 14h7l-1 8 10-12h-7z',web:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M2 12h20 M12 2c6 6 6 14 0 20 M12 2c-6 6-6 14 0 20',full:'M4 4h16v16H4z M4 15h16 M16 18h1',rootkit:'M8 8h8v10H8z M9 4l2 4 M15 4l-2 4 M4 10h4 M16 10h4 M4 16h4 M16 16h4 M12 8v10',docker:'M3 7h18v14H3z M3 7l9-5 9 5 M12 7v14',virus:'M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6z M8 12l3 3 5-6',process:'M2 12h5l3-8 4 16 3-8h5',update:'M20 8a8 8 0 1 0 0 8 M20 3v5h-5',stop:'M5 5h14v14H5z'};
+function ico(m){return '<svg class="uiico" viewBox="0 0 24 24" aria-hidden="true"><path d="'+(icons[m]||icons.virus)+'"/></svg>'}
+function el(id){return root.querySelector('#vpsc-'+id)}
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function dt(x){return x?new Date(x*1000).toLocaleString('zh-TW'):'尚未更新'}
+function api(method,data,cb){bt_tools.send({url:'/plugin?action=a&name=vps_security&s='+method,data:data||{}},cb)}
+function table(head,rows){return '<table><thead><tr>'+head.map(function(x){return '<th>'+esc(x)+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(row){return '<tr>'+row.map(function(x){return '<td>'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
+function act(method,data){el('msg').textContent='處理中…';api(method,data,function(r){el('msg').textContent=r.msg||'已送出';refresh()})}
+Object.keys(names).forEach(function(m){var b=document.createElement('button');b.innerHTML=ico(m)+names[m];b.onclick=function(){act('start',{mode:m})};el('actions').appendChild(b)});
+var stop=document.createElement('button');stop.innerHTML=ico('stop')+'停止掃描';stop.className='stop';stop.onclick=function(){act('stop',{})};el('actions').appendChild(stop);
+el('auto').onchange=function(){act('response_config',{enabled:el('auto').checked?'1':'0'})};
+function ngxAct(m,d){el('ngx-msg').textContent='處理中…';api(m,d,function(r){el('ngx-msg').textContent=r.msg||'已送出';refresh()})}
+el('ngx-check').innerHTML=ico('virus')+'立即安全檢查';
+el('ngx-check').onclick=function(){ngxAct('nginx_check',{})};
+el('ngx-auto').onchange=function(){if(!el('ngx-auto').checked&&!confirm('停用自動巡檢？現有防火牆規則仍保留。')){el('ngx-auto').checked=true;return}ngxAct('nginx_schedule',{enabled:el('ngx-auto').checked?'1':'0'})};
+function renderNginx(r){
+var n=r.nginx||{},c=n.chains||{},hist=r.nginx_history||[],sc=n.site_checks||{};
+var num=function(v){return Number(v||0).toLocaleString('zh-TW')};
+el('ngx-auto').checked=r.nginx_timer==='active';
+var cards=[['核心早期攔截',num((c.early||{}).drop),c.early&&c.early.active?'good':'bad'],['網站連線攔截',num((c.web||{}).drop),c.web&&c.web.active?'good':'bad'],['管理埠攔截',num((c.panel||{}).drop),c.panel&&c.panel.active?'good':'bad'],['設定完整性',n.time?(n.changed||[]).length+' / '+n.baseline_count:'未檢查',(n.changed||[]).length?'bad':'good']];
+el('ngx-kpi').innerHTML=cards.map(function(a){return '<div class="tile"><div class="muted">'+esc(a[0])+'</div><b class="'+a[2]+'">'+esc(a[1])+'</b></div>'}).join('');
+var max=Math.max(1,...hist.map(function(x){return Object.values(x.delta||{}).reduce(function(a,b){return a+b},0)}));
+el('ngx-chart').innerHTML=hist.map(function(x){var v=Object.values(x.delta||{}).reduce(function(a,b){return a+b},0);return '<i title="'+esc(dt(x.time)+'：'+num(v)+' 個封包')+'" style="height:'+Math.max(2,100*v/max)+'%"></i>'}).join('');
+el('ngx-note').textContent='最後巡檢：'+dt(n.time)+'；長條為相鄰取樣新增丟棄封包，非攻擊人數或唯一連線。計數自防火牆規則建立起累積。';
+el('ngx-status').innerHTML=table(['防護項目','狀態'],[['核心早期攔截',c.early&&c.early.active?'已掛載':'異常'],['網站連線限流',c.web&&c.web.active?'已掛載':'異常'],['寶塔管理埠限流',c.panel&&c.panel.active?'已掛載':'異常'],['Nginx 語法',n.syntax_ok?'通過':'尚未通過'],['已知惡意網域',n.time?num(n.ioc_count)+' 處':'未檢查'],['AX 來源防護',sc.origin?'設定存在':'未確認'],['AX 上傳執行限制',sc.upload?'設定載入':'未確認'],['寶塔反向代理限流',sc.panel_limit?'設定存在':'未確認']]);
+el('ngx-issues').innerHTML=(n.issues||[]).map(function(x){return '<div class="incident high"><strong>'+esc(x.detail)+'</strong><div class="path">'+esc(x.path)+'</div></div>'}).join('')+(n.repairs||[]).map(function(x){return '<p class="warn">'+esc(x)+'</p>'}).join('')+((n.new_configs||[]).length?'<details><summary>未納入舊完整性基準：'+n.new_configs.length+' 個設定檔（不代表感染）</summary>'+n.new_configs.map(function(x){return '<div class="path">'+esc(x)+'</div>'}).join('')+'</details>':'')+((n.warnings||[]).length?'<details><summary>Nginx 語法警告 '+n.warnings.length+'</summary>'+n.warnings.map(function(x){return '<p>'+esc(x)+'</p>'}).join('')+'</details>':'');
+}
+var currentIncidents=[];
+function threatAct(op,id){
+ var msgs={exclude:'只排除目前檔案雜湊與這項可疑特徵，確定？',unexclude:'取消排除？',quarantine:'隔離會移除原本路徑，可能影響網站功能，確定？',restore:'還原可能重新引入威脅，確定？',delete:'永久刪除隔離檔，無法復原，確定？',bulk:'只清理雜湊已確認的感染暫存檔，不會刪除正式網站或可疑檔案，確定？'};
+ if(!confirm(msgs[op]))return;
+ el('threat-msg').textContent='處理中…';api('incident_action',{operation:op,id:id||'',confirm:'1'},function(r){el('threat-msg').textContent=r.msg||'完成';refresh()});
+}
+el('bulk').onclick=function(){threatAct('bulk','')};
+el('filter').onchange=function(){renderThreats(currentIncidents)};
+function renderThreats(items){
+ currentIncidents=items;var mode=el('filter').value;
+ var labels={review:'待複核',excluded:'已排除',quarantined:'已隔離',restored:'已還原',deleted:'已刪除',pending:'處理異常'};
+ var selected=items.filter(function(x){return mode==='all'||(mode==='open'?['review','restored','pending'].indexOf(x.status)!==-1:x.status===mode)});
+ function btn(x,op,label,cls){return '<button class="'+cls+'" data-op="'+op+'" data-id="'+esc(x.id)+'">'+label+'</button>'}
+ el('incidents').innerHTML=selected.length?selected.map(function(x){
+ var buttons='',file=!!x.observed_sha;
+ if(x.status==='review'||x.status==='restored'){if(file&&x.severity!=='high')buttons+=btn(x,'exclude','排除','secondary');if(file)buttons+=btn(x,'quarantine','隔離','amber')}
+ if(x.status==='excluded')buttons+=btn(x,'unexclude','取消排除','secondary');
+ if(x.status==='quarantined')buttons+=btn(x,'restore','還原','secondary')+btn(x,'delete','永久刪除','danger');
+ return '<div class="incident '+(x.severity==='high'?'high':'')+'"><strong>'+esc(x.kind)+'</strong> · '+esc(labels[x.status]||x.status)+'<div class="path">'+esc(x.path)+'</div><div>'+esc(x.detail)+'</div><div class="action">'+esc(x.action)+'</div><div class="muted">最後發現：'+esc(dt(x.last))+'</div>'+buttons+'</div>'
+ }).join(''):'<p>此分類沒有紀錄</p>';
+ Array.from(el('incidents').querySelectorAll('[data-op]')).forEach(function(b){b.onclick=function(){threatAct(b.getAttribute('data-op'),b.getAttribute('data-id'))}});
+}
+function render(r){if(!r||!r.status||!r.scan){el('refresh').textContent='無法取得掃描狀態';return}
+renderNginx(r);var s=r.scan,f=s.findings||[],h=r.history||[],hits=s.hits||0;
+var incidents=r.incidents||[],high=incidents.filter(function(x){return x.severity==='high'&&['review','pending','restored'].indexOf(x.status)!==-1}).length,quarantined=incidents.filter(function(x){return x.status==='quarantined'}).length;
+el('auto').checked=!!r.auto_response;
+el('threat-summary').innerHTML='<span class="bad">高風險 '+high+'</span><span class="warn">待複核 '+incidents.filter(function(x){return x.severity!=='high'&&x.status==='review'}).length+'</span><span class="good">已隔離 '+quarantined+'</span>';
+renderThreats(incidents);
+el('audit').innerHTML=table(['時間','操作','結果'],(r.actions||[]).slice().reverse().map(function(x){return [dt(x.time),({exclude:'排除',unexclude:'取消排除',quarantine:'隔離',restore:'還原',delete:'刪除',bulk:'一鍵清理'})[x.action]||x.action,x.path+' · '+x.result]}));
+var bk=r.backup||{};el('backup').innerHTML=table(['項目','內容'],[['救援包',bk.path||'尚未建立'],['版本',bk.version||'—'],['SHA256',bk.sha256||'—']]);
+el('refresh').textContent='最後更新 '+new Date().toLocaleTimeString('zh-TW');
+el('kpi').innerHTML=[['掃描狀態',states[s.state]||s.state,s.state==='partial'||s.state==='interrupted'?'warn':''],['本次特徵命中',s.state==='never'?'—':hits,hits?'warn':''],['Maldet 病毒庫',r.db?'已就緒':'尚未就緒',r.db?'good':'bad'],['SSH 防護',r.fail2ban==='active'?'運作中':'未啟用',r.fail2ban==='active'?'good':'bad']].map(function(a){return '<div class="tile"><div class="muted">'+esc(a[0])+'</div><b class="'+esc(a[2]||'')+'">'+esc(a[1])+'</b></div>'}).join('');
+el('phase').textContent=(names[s.mode]||'')+' · '+(s.phase||'尚未啟動');
+var percent=s.total?Math.min(100,Math.round(100*s.done/s.total)):0;el('progress').style.width=(s.state==='running'&&s.phase!=='網站特徵掃描'?'0':percent)+'%';
+el('count').textContent='網站檔案 '+(s.done||0)+' / '+(s.total||0)+'；其他引擎不提供精確進度。';
+Array.from(el('actions').querySelectorAll('button')).forEach(function(b){b.disabled=b===stop?!r.active:r.active});
+el('resource').innerHTML=[['主機負載',r.load],['RAM',r.ram],['磁碟',r.disk]].map(function(a){return '<div class="track"><span>'+a[0]+'</span><div class="bar"><i style="width:'+Math.min(100,a[1])+'%"></i></div><b>'+a[1]+'%</b></div>'}).join('');
+var max=Math.max(1,...h.map(function(x){return x.hits||0}));el('chart').innerHTML=h.length?h.map(function(x){return '<i title="'+esc(dt(x.end)+'：'+(x.hits||0))+'" style="height:'+Math.max(3,100*(x.hits||0)/max)+'%"></i>'}).join(''):'<span class="muted">尚無紀錄</span>';
+el('timers').innerHTML='';Object.keys(intervals).forEach(function(m){var row=document.createElement('label');row.className='switch';var t=document.createElement('span');t.textContent=names[m]+' · '+intervals[m];var c=document.createElement('input');c.type='checkbox';c.checked=!!r.timers[m];c.onchange=function(){act('schedule',{mode:m,enabled:c.checked?'1':'0'})};row.append(t,c);el('timers').appendChild(row)});
+el('engines').innerHTML=table(['引擎','狀態'],[['原生防毒引擎',r.engine_version||'尚未驗證'],['病毒庫版本',(r.db_info||{}).version||'尚未就緒'],['病毒庫更新時間',dt(r.db)],['病毒碼自動更新',r.db_timer==='active'?'排程運作中':'未運作'],['更新狀態',r.db_message||'尚未確認'],['MD5 特徵',((r.db_info||{}).counts||{}).MD5||0],['SHA256 特徵（替代雜湊集合）',((r.db_info||{}).counts||{}).SHA256||0],['HEX 特徵',((r.db_info||{}).counts||{}).HEX||0],['複合特徵',((r.db_info||{}).counts||{}).CSIG||0],['YARA 規則',((r.db_info||{}).counts||{}).YARA||0]].concat(Object.keys(s.engines||{}).map(function(k){return [k,s.engines[k]]})));
+el('findings').innerHTML=f.length?table(['類型','位置','說明'],f.map(function(x){return [x.kind,x.path,x.detail]})):'<span class="muted">'+(s.state==='never'?'尚未掃描':'本次暫無命中紀錄，不代表全系統安全')+'</span>';
+el('errors').textContent=(s.errors||[]).join('；');
+el('history').innerHTML=table(['時間','類型','結果','命中'],h.slice().reverse().map(function(x){return [dt(x.end),names[x.mode],states[x.state],x.hits||0]}))}
+function refresh(){if(!document.body.contains(root)){clearInterval(timer);return}if(busy)return;busy=true;api('status',{},function(r){busy=false;render(r)});setTimeout(function(){busy=false},12000)}
+Array.from(root.querySelectorAll('h3')).forEach(function(h,i){h.innerHTML=ico(['virus','process','full','update','rootkit','web','docker'][i])+h.innerHTML});refresh();timer=setInterval(refresh,5000);
+})();
+</script>

@@ -1,0 +1,8 @@
+[Unit]
+Description=VPS Security Nginx five minute protection monitoring
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=5min
+Unit=vps-security-nginx.service
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=VPS security low priority scanner
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'exec /usr/bin/python3 /opt/vps-security/scan.py "$(cat /var/lib/vps-security/mode)"'
+Nice=15
+IOSchedulingClass=idle
+CPUQuota=20%
+MemoryMax=2G
+TimeoutStartSec=infinity
+KillMode=control-group
+UMask=0077
